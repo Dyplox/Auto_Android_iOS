@@ -14,8 +14,8 @@
   },
   "devDependencies": {
     "allure": "3.33.0",
-    "appium": "4.0.0",
-    "appium-uiautomator2-driver": "9.3.0",
-    "appium-xcuitest-driver": "13.6.1"
+    "appium": "4.0.2",
+    "appium-uiautomator2-driver": "10.4.1",
+    "appium-xcuitest-driver": "13.8.4"
   }
 }
