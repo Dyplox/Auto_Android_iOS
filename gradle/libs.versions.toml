@@ -4,7 +4,7 @@ appium-java-client = "11.0.0"
 selenium = "4.53.0"
 junit = "6.1.3"
 assertj = "3.27.7"
-allure = "3.1.1"
+allure = "3.2.0"
 # 1.9.27 is the first AspectJ release that can weave Java 27 bytecode
 aspectj = "1.9.27"
 slf4j = "2.0.20"
